@@ -1,4 +1,5 @@
 import { describe, it } from "vitest";
+import { test } from '@applitools/eyes-playwright/fixture';
 
 import "./Primary";
 
